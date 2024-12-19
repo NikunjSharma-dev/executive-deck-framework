@@ -4,3 +4,4 @@
 - `2024-12-17 17:15:21 +0530` — clean up esg slide notes
 - `2024-12-18 19:05:50 +0530` — polish documentation notes
 - `2024-12-19 09:51:05 +0530` — refine rpet adoption sensitivity
+- `2024-12-19 10:11:11 +0530` — add benchmark notes
