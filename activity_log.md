@@ -7,3 +7,4 @@
 - `2024-12-19 10:11:11 +0530` — add benchmark notes
 - `2024-12-19 10:36:08 +0530` — minor cleanup
 - `2024-12-19 10:51:32 +0530` — update polyester flow assumptions
+- `2024-12-19 11:00:39 +0530` — simplify config handling
