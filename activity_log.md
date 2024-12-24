@@ -10,3 +10,4 @@
 - `2024-12-19 11:00:39 +0530` — simplify config handling
 - `2024-12-24 16:13:54 +0530` — update notes
 - `2024-12-24 16:55:39 +0530` — improve error messages
+- `2024-12-24 19:35:17 +0530` — refine rpet adoption sensitivity
