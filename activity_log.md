@@ -12,3 +12,4 @@
 - `2024-12-24 16:55:39 +0530` — improve error messages
 - `2024-12-24 19:35:17 +0530` — refine rpet adoption sensitivity
 - `2024-12-24 21:03:51 +0530` — refactor helper logic
+- `2024-12-25 11:59:26 +0530` — clean up esg slide notes
