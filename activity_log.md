@@ -19,3 +19,4 @@
 - `2025-01-09 13:11:36 +0530` — update polyester flow assumptions
 - `2025-01-09 13:52:42 +0530` — update todo checklist
 - `2025-01-09 15:45:59 +0530` — refine rpet adoption sensitivity
+- `2025-01-09 16:00:50 +0530` — tighten validation checks
