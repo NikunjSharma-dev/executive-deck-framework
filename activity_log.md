@@ -16,3 +16,4 @@
 - `2024-12-25 12:52:48 +0530` — simplify config handling
 - `2024-12-25 13:01:46 +0530` — clean up formatting
 - `2024-12-30 17:25:42 +0530` — update todo checklist
+- `2025-01-09 13:11:36 +0530` — update polyester flow assumptions
