@@ -21,3 +21,4 @@
 - `2025-01-09 15:45:59 +0530` — refine rpet adoption sensitivity
 - `2025-01-09 16:00:50 +0530` — tighten validation checks
 - `2025-01-09 16:27:27 +0530` — clean up esg slide notes
+- `2025-01-11 17:00:44 +0530` — refactor helper logic
