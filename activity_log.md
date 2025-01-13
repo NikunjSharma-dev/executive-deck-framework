@@ -22,3 +22,4 @@
 - `2025-01-09 16:00:50 +0530` — tighten validation checks
 - `2025-01-09 16:27:27 +0530` — clean up esg slide notes
 - `2025-01-11 17:00:44 +0530` — refactor helper logic
+- `2025-01-13 13:55:57 +0530` — update todo checklist
