@@ -24,3 +24,4 @@
 - `2025-01-11 17:00:44 +0530` — refactor helper logic
 - `2025-01-13 13:55:57 +0530` — update todo checklist
 - `2025-01-14 10:44:49 +0530` — tighten validation checks
+- `2025-01-14 11:50:06 +0530` — refine rpet adoption sensitivity
