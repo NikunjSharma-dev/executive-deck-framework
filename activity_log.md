@@ -29,3 +29,4 @@
 - `2025-01-14 12:58:04 +0530` — tighten validation checks
 - `2025-01-17 13:21:32 +0530` — clean up formatting
 - `2025-01-17 14:46:43 +0530` — update todo checklist
+- `2025-01-17 15:19:06 +0530` — update polyester flow assumptions
