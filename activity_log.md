@@ -31,3 +31,4 @@
 - `2025-01-17 14:46:43 +0530` — update todo checklist
 - `2025-01-17 15:19:06 +0530` — update polyester flow assumptions
 - `2025-01-20 10:49:33 +0530` — adjust logging output
+- `2025-01-20 11:33:49 +0530` — improve error messages
