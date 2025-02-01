@@ -35,3 +35,4 @@
 - `2025-01-20 13:00:48 +0530` — update todo checklist
 - `2025-01-20 13:44:26 +0530` — update polyester flow assumptions
 - `2025-01-30 13:24:19 +0530` — fix edge case
+- `2025-02-01 13:19:17 +0530` — polish documentation notes
